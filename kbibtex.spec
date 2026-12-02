@@ -4,11 +4,11 @@
 
 Name:		kbibtex
 Version:	0.10.0
-Release:	1
+Release:	2
 Summary:	A BibTeX editor for KDE
 Group:		Editors
 License:	GPLv2+
-URL:		https://home.gna.org/kbibtex/
+URL:		https://apps.kde.org/kbibtex/
 Source0:	http://download.kde.org/stable/KBibTeX/%{version}/%{name}-%{version}.tar.xz
 BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(libxslt)
