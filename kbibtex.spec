@@ -10,6 +10,8 @@ Group:		Editors
 License:	GPLv2+
 URL:		https://apps.kde.org/kbibtex/
 Source0:	http://download.kde.org/stable/KBibTeX/%{version}/%{name}-%{version}.tar.xz
+# ICU 75 and newer require C++17. Upstream commit 4d9ce600.
+Patch0:		kbibtex-0.10.0-icu75-cxx17.patch
 BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(libxslt)
 BuildRequires:	pkgconfig(poppler-qt5)
@@ -69,7 +71,7 @@ Group:    System/Libraries
 Library files for KBibTeX.
 
 %prep
-%setup -q
+%autosetup -p1
 
 %build
 #export CC=gcc
