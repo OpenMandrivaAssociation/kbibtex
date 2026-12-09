@@ -15,6 +15,7 @@ BuildRequires:	pkgconfig(libxslt)
 BuildRequires:	pkgconfig(poppler-qt5)
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 
 BuildRequires: cmake(Qt5Qml)
 BuildRequires: cmake(Qt5Quick)
